@@ -1,0 +1,35 @@
+# Decap CMS — edit content/clinic.json from /admin (GitHub login required).
+# Replace repo with your GitHub user/org before deploy (e.g. hezron-tan/at-dental-clinic).
+
+backend:
+  name: github
+  repo: hezron-tan/at-dental-clinic
+  branch: main
+# Optional for local dev only: uncomment + run `npm run cms:proxy`
+# local_backend: true
+
+site_url: https://example.com
+display_url: https://example.com
+media_folder: images/uploads
+public_folder: /images/uploads
+
+collections:
+  - name: clinic
+    label: Clinic site
+    files:
+      - name: info
+        label: Clinic information
+        file: content/clinic.json
+        fields:
+          - { label: Clinic name, name: name, widget: string }
+          - { label: Tagline, name: tagline, widget: string }
+          - { label: Address, name: address, widget: text }
+          - { label: Phone, name: phone, widget: string }
+          - { label: Email, name: email, widget: string }
+          - { label: Office hours, name: hours, widget: string }
+          - label: Social links
+            name: social
+            widget: object
+            fields:
+              - { label: Facebook URL, name: facebook, widget: string }
+              - { label: Instagram URL, name: instagram, widget: string }

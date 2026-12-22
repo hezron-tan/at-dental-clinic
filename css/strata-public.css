@@ -1,0 +1,302 @@
+/* A.T. Dental Clinic — Strata public site theme overrides */
+
+html:has(body.strata-public) {
+  overflow-x: hidden;
+}
+
+body.strata-public {
+  font-family: 'Montserrat', 'Source Sans Pro', sans-serif;
+  overflow-x: hidden;
+  width: 100%;
+  max-width: 100%;
+  background-color: var(--at-cream, #f1e7db);
+}
+
+/* PDF cover (page 1): solid olive panel, cream wordmark — no photo background */
+body.strata-public #header {
+  background-image: none !important;
+  background-color: var(--at-olive, #66664b) !important;
+  background-position: center center !important;
+  -moz-align-items: center;
+  -webkit-align-items: center;
+  -ms-align-items: center;
+  align-items: center;
+  text-align: center;
+}
+
+body.strata-public #header > .inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+body.strata-public #main {
+  max-width: none !important;
+  box-sizing: border-box;
+}
+
+@media screen and (min-width: 981px) {
+  body.strata-public #main {
+    width: calc(100% - 35%) !important;
+    margin-left: 35% !important;
+  }
+}
+
+@media screen and (min-width: 981px) and (max-width: 1280px) {
+  body.strata-public #main {
+    width: calc(100% - 30%) !important;
+    margin-left: 30% !important;
+  }
+}
+
+@media screen and (max-width: 980px) {
+  body.strata-public #main {
+    width: 100% !important;
+    margin-left: 0 !important;
+  }
+}
+
+body.strata-public .container,
+body.strata-public .row {
+  max-width: 100%;
+  min-width: 0 !important;
+}
+
+body.strata-public .visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+body.strata-public .brand-cover-hero {
+  margin: 0.5em 0 0;
+}
+
+body.strata-public .brand-lockup {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-weight: inherit;
+}
+
+body.strata-public .brand-logo-link {
+  display: block;
+  margin: 0 auto;
+  border: 0;
+  line-height: 0;
+  max-width: min(92vw, 32rem);
+}
+
+body.strata-public .brand-logo-link:hover {
+  opacity: 0.94;
+}
+
+body.strata-public .brand-logo-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 2px;
+}
+
+body.strata-public .brand-tagline {
+  display: block;
+  margin: 1.25em auto 0;
+  max-width: 28em;
+  font-family: 'Montserrat', sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: clamp(0.85rem, 2vw, 1rem);
+  letter-spacing: 0.06em;
+  line-height: 1.5;
+  color: rgba(255, 242, 226, 0.88);
+  text-transform: none;
+}
+
+body.strata-public .button.special,
+body.strata-public input[type='submit'].special,
+body.strata-public button.special {
+  background-color: var(--at-copper, #c49a6c) !important;
+  color: var(--bs-ink-on-cyan, #3d3d2e) !important;
+}
+
+body.strata-public .button.special:hover,
+body.strata-public input[type='submit'].special:hover {
+  background-color: var(--at-copper-hover, #b08858) !important;
+}
+
+body.strata-public #main a {
+  color: var(--at-olive, #66664b);
+  border-bottom-color: rgba(102, 102, 75, 0.35);
+}
+
+body.strata-public a:hover {
+  color: var(--at-copper-hover, #b08858);
+  border-bottom-color: transparent;
+}
+
+body.strata-public #main {
+  background-color: var(--at-cream, #f1e7db);
+}
+
+body.strata-public .site-main-footer {
+  margin-top: 2em;
+  padding: 0.65em 0.75em;
+  border-top: 1px solid rgba(102, 102, 75, 0.22);
+  background: rgba(102, 102, 75, 0.06);
+  border-radius: 3px;
+  text-align: left;
+}
+
+body.strata-public .site-main-footer .copyright {
+  color: rgba(61, 61, 46, 0.85);
+  font-size: 0.72em;
+  font-weight: 400;
+  line-height: 1.45;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+body.strata-public .site-main-footer .copyright li {
+  border-left: solid 1px rgba(102, 102, 75, 0.28);
+  display: inline-block;
+  line-height: 1.35;
+  margin-left: 0.55em;
+  padding-left: 0.55em;
+}
+
+body.strata-public .site-main-footer .copyright li:first-child {
+  border-left: 0;
+  margin-left: 0;
+  padding-left: 0;
+}
+
+body.strata-public .site-main-footer .copyright a {
+  color: var(--at-olive-deep, #4f4f3a);
+  font-weight: 500;
+  border-bottom: 1px solid rgba(102, 102, 75, 0.35);
+}
+
+body.strata-public .site-main-footer .copyright a:hover {
+  color: var(--at-olive, #66664b);
+  border-bottom-color: var(--at-copper, #c49a6c);
+}
+
+body.strata-public .banner-actions {
+  margin-top: 1.5em;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75em;
+  justify-content: center;
+}
+
+body.strata-public .banner-actions .button {
+  margin: 0;
+  box-shadow: none;
+}
+
+body.strata-public #header .banner-actions .button:not(.special) {
+  background: var(--at-cream-ink, #fff2e2) !important;
+  border: 1px solid var(--at-cream-ink, #fff2e2) !important;
+  color: var(--at-olive, #66664b) !important;
+  box-shadow: inset 0 0 0 1px rgba(61, 61, 46, 0.08);
+}
+
+body.strata-public #header .banner-actions .button:not(.special):hover {
+  background: #ffffff !important;
+  border-color: #ffffff !important;
+  color: var(--at-olive-deep, #4f4f3a) !important;
+}
+
+body.strata-public #header .banner-actions a.button:not(.special) {
+  border-bottom: 0;
+}
+
+body.strata-public #header .banner-actions .button.special {
+  background: var(--at-copper, #c49a6c) !important;
+  border-color: var(--at-copper, #c49a6c) !important;
+  color: var(--bs-ink-on-cyan, #3d3d2e) !important;
+}
+
+body.strata-public #header .banner-actions .button.special:hover {
+  background: var(--at-copper-hover, #b08858) !important;
+  border-color: var(--at-copper-hover, #b08858) !important;
+}
+
+body.strata-public .welcome-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1em;
+  margin-top: 1.5em;
+}
+
+body.strata-public .welcome-gallery img {
+  flex: 1 1 200px;
+  min-width: 0;
+  width: 100%;
+  max-height: 220px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+body.strata-public .welcome-gallery-caption {
+  font-size: 0.85em;
+  color: rgba(74, 74, 63, 0.85);
+  margin-top: 0.75em;
+}
+
+body.strata-public #services .work-item h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.35em;
+}
+
+body.strata-public #services .service-icon {
+  display: block;
+  font-size: 2em;
+  color: var(--at-copper, #c49a6c);
+  margin-bottom: 0.35em;
+}
+
+body.strata-public #hours .hours-layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5em;
+  align-items: center;
+}
+
+body.strata-public #hours .hours-layout > * {
+  flex: 1 1 260px;
+}
+
+body.strata-public #contact .contact-form-note {
+  font-size: 0.9em;
+  color: rgba(74, 74, 63, 0.9);
+  margin-bottom: 1em;
+}
+
+body.strata-public #contact .contact-social {
+  margin: 1.25em 0 0;
+  padding: 0;
+}
+
+body.strata-public #contact .contact-social a {
+  color: var(--at-olive, #66664b);
+  border-bottom: 0;
+  font-size: 1.35em;
+}
+
+body.strata-public #contact .contact-social a:hover {
+  color: var(--at-copper, #c49a6c);
+}
+
+body.strata-public #clinic-address,
+body.strata-public #clinic-phone,
+body.strata-public #clinic-email {
+  display: inline;
+}

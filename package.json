@@ -1,0 +1,21 @@
+{
+  "name": "at-dental-clinic",
+  "private": true,
+  "type": "module",
+  "description": "A.T. Dental Clinic public site (static + Decap CMS)",
+  "scripts": {
+    "build:site": "node scripts/prepare-dist.mjs",
+    "serve": "npm run build:site && node scripts/static-server.mjs",
+    "test": "playwright test",
+    "test:ui": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report",
+    "cms:proxy": "npx decap-server"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "@types/node": "^26.1.1",
+    "decap-server": "^3.5.0",
+    "typescript": "^7.0.2"
+  }
+}
