@@ -8,8 +8,9 @@ backend:
 # Optional for local dev only: uncomment + run `npm run cms:proxy`
 # local_backend: true
 
-site_url: https://example.com
-display_url: https://example.com
+site_url: https://hezron-tan.github.io/at-dental-clinic
+display_url: https://hezron-tan.github.io/at-dental-clinic
+# Decap GitHub login on Pages needs an OAuth app — see docs/DEPLOY-GITHUB-PAGES.md
 media_folder: images/uploads
 public_folder: /images/uploads
 

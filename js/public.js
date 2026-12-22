@@ -1,7 +1,8 @@
 (function () {
   'use strict';
 
-  var CLINIC_DATA_URL = '/data/clinic.json';
+  /** Works on site root and GitHub Pages project URLs (e.g. /at-dental-clinic/). */
+  var CLINIC_DATA_URL = new URL('data/clinic.json', window.location.href).href;
 
   /** Sets the footer copyright year to the current calendar year. */
   function setCopyrightYear() {
